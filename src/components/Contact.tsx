@@ -27,14 +27,14 @@ const Contact = () => {
     e.preventDefault();
 
     if (!form.name.trim() || !form.email.trim() || !form.message.trim()) {
-      toast({ title: "Please fill in all fields.", variant: "destructive" });
+      toast({ title: "Vul alle velden in.", variant: "destructive" });
       return;
     }
 
     if (!WEB3FORMS_ACCESS_KEY) {
       toast({
-        title: "Email is not configured yet.",
-        description: "Add VITE_WEB3FORMS_ACCESS_KEY to your local environment.",
+        title: "E-mail is nog niet geconfigureerd.",
+        description: "Voeg VITE_WEB3FORMS_ACCESS_KEY toe aan je lokale omgeving.",
         variant: "destructive",
       });
       return;
@@ -51,8 +51,8 @@ const Contact = () => {
         },
         body: JSON.stringify({
           access_key: WEB3FORMS_ACCESS_KEY,
-          subject: "New website contact form message",
-          from_name: "Her Wellness Studio",
+          subject: "Nieuw bericht via het contactformulier",
+          from_name: "Stephanie Hallard",
           name: form.name.trim(),
           email: form.email.trim(),
           replyto: form.email.trim(),
@@ -65,21 +65,21 @@ const Contact = () => {
       const errorMessage =
         result.body?.message ||
         result.message ||
-        `Unable to send message (${response.status}).`;
+        `Bericht verzenden mislukt (${response.status}).`;
 
       if (!response.ok || !result.success) {
         throw new Error(errorMessage);
       }
 
-      toast({ title: "Message sent!", description: "Stephanie will be in touch soon." });
+      toast({ title: "Bericht verzonden!", description: "Stephanie neemt binnenkort contact op." });
       setForm({ name: "", email: "", message: "" });
       setBotcheck("");
     } catch (error) {
       const description =
-        error instanceof Error ? error.message : "Please try again in a moment.";
+        error instanceof Error ? error.message : "Probeer het over een moment opnieuw.";
 
       toast({
-        title: "Unable to send message.",
+        title: "Bericht verzenden mislukt.",
         description,
         variant: "destructive",
       });
@@ -95,24 +95,24 @@ const Contact = () => {
         <div>
           <p className="font-body text-xs tracking-[0.3em] uppercase text-primary mb-3">Contact</p>
           <h2 className="font-heading text-4xl md:text-5xl font-light text-foreground mb-6 leading-tight">
-            Let's Connect
+            Neem contact op
           </h2>
           <p className="font-body text-muted-foreground leading-relaxed mb-8">
-            Whether you're looking to begin a practice, explore therapy, or join an art workshop — I'd love to hear from you.
+            Of je nu therapie wilt ontdekken, wilt deelnemen aan een kunstworkshop, graag meer wil bewegen of een andere vraag hebt over je welzijn — ik hoor het graag van je.
           </p>
 
           <div className="space-y-4 font-body text-sm text-muted-foreground">
             <div>
-              <p className="font-semibold text-foreground mb-1">Location</p>
-              <p>Available for in-person and online sessions</p>
+              <p className="font-semibold text-foreground mb-1">Locatie</p>
+              <p>Beschikbaar voor zowel fysieke als online sessies. Ik werk in de omgeving Ieper en omstreken.</p>
             </div>
             <div>
-              <p className="font-semibold text-foreground mb-1">Email</p>
+              <p className="font-semibold text-foreground mb-1">E-mail</p>
               <p>stephaniehallard@gmail.com</p>
             </div>
             <div>
-              <p className="font-semibold text-foreground mb-1">Social</p>
-              <p>@stephanie.wellness</p>
+              <p className="font-semibold text-foreground mb-1">GSM-nummer</p>
+              <p>+32 456 24 79 23</p>
             </div>
           </div>
         </div>
@@ -130,7 +130,7 @@ const Contact = () => {
             aria-hidden="true"
           />
           <div>
-            <label className="font-body text-xs tracking-wider uppercase text-muted-foreground mb-1.5 block">Name</label>
+            <label className="font-body text-xs tracking-wider uppercase text-muted-foreground mb-1.5 block">Naam</label>
             <Input
               value={form.name}
               onChange={(e) => setForm({ ...form, name: e.target.value })}
@@ -140,7 +140,7 @@ const Contact = () => {
             />
           </div>
           <div>
-            <label className="font-body text-xs tracking-wider uppercase text-muted-foreground mb-1.5 block">Email</label>
+            <label className="font-body text-xs tracking-wider uppercase text-muted-foreground mb-1.5 block">E-mail</label>
             <Input
               type="email"
               value={form.email}
@@ -151,7 +151,7 @@ const Contact = () => {
             />
           </div>
           <div>
-            <label className="font-body text-xs tracking-wider uppercase text-muted-foreground mb-1.5 block">Message</label>
+            <label className="font-body text-xs tracking-wider uppercase text-muted-foreground mb-1.5 block">Bericht</label>
             <Textarea
               value={form.message}
               onChange={(e) => setForm({ ...form, message: e.target.value })}
@@ -166,7 +166,7 @@ const Contact = () => {
             disabled={isSubmitting}
             className="w-full font-body text-sm tracking-widest uppercase bg-primary text-primary-foreground hover:bg-primary/90 rounded-sm py-6"
           >
-            {isSubmitting ? "Sending..." : "Send Message"}
+            {isSubmitting ? "Verzenden..." : "Verzend"}
           </Button>
         </form>
       </div>
