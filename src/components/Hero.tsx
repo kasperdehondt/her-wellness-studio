@@ -1,4 +1,4 @@
-import stephaniePortrait from "@/assets/stephanie-portrait.jpeg";
+import stephaniePortrait from "@/assets/stephanie-hero-portrait.jpeg.asset.json";
 
 const Hero = () => {
   return (
@@ -26,7 +26,7 @@ const Hero = () => {
 
       {/* Right — Image */}
       <img
-        src={stephaniePortrait}
+        src={stephaniePortrait.url}
         alt="Stephanie, holistisch gezondheidscoach"
         className="w-1/2 md:w-1/4 object-cover self-center"
       />

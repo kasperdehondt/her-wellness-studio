@@ -34,19 +34,19 @@ const Services = () => {
           Wat ik aanbied
         </h2>
 
-        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid sm:grid-cols-2 xl:grid-cols-3 gap-8">
           {services.map((service) => (
             <div
               key={service.title}
-              className="group p-8 bg-background rounded-sm border border-border hover:border-primary/40 hover:shadow-lg transition-all duration-500 cursor-default"
+              className="group aspect-square flex flex-col justify-center overflow-hidden p-6 lg:p-10 bg-background rounded-sm border border-border hover:border-primary/40 hover:shadow-lg transition-all duration-500 cursor-default"
             >
-              <span className="block text-3xl text-primary/60 group-hover:text-primary transition-colors duration-500 mb-6">
+              <span className="block text-3xl text-primary/60 group-hover:text-primary transition-colors duration-500 mb-4">
                 {service.icon}
               </span>
-              <h3 className="font-heading text-2xl font-medium text-foreground mb-3">
+              <h3 className="font-heading text-xl lg:text-2xl font-medium text-foreground mb-2">
                 {service.title}
               </h3>
-              <p className="font-body text-sm text-muted-foreground leading-relaxed whitespace-pre-line">
+              <p className="font-body text-[13px] lg:text-sm text-muted-foreground leading-relaxed whitespace-pre-line">
                 {service.description}
               </p>
             </div>
