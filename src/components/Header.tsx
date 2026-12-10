@@ -1,10 +1,11 @@
 import { useState, useEffect } from "react";
 
 const navLinks = [
-  { label: "Over", href: "#about" },
-  { label: "diensten", href: "#services" },
-  { label: "Gallerij", href: "#gallery" },
-  { label: "Contact", href: "#contact" },
+  { label: "Over", href: "/#about" },
+  { label: "diensten", href: "/#services" },
+  { label: "Gallerij", href: "/#gallery" },
+  { label: "Atelier", href: "/atelier" },
+  { label: "Contact", href: "/#contact" },
 ];
 
 const Header = () => {
@@ -24,7 +25,7 @@ const Header = () => {
       }`}
     >
       <div className="max-w-7xl mx-auto flex items-center justify-between px-6 py-4">
-        <a href="#" className="font-heading text-2xl font-semibold text-foreground tracking-wide">
+        <a href="/" className="font-heading text-2xl font-semibold text-foreground tracking-wide">
           Stephanie
         </a>
 
