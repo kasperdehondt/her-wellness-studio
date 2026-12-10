@@ -21,7 +21,7 @@ const Gallery = () => {
   return (
     <section id="gallery" className="py-24 md:py-32 max-w-7xl mx-auto px-8 md:px-16 lg:px-24">
       <div ref={ref} className="opacity-0">
-        <p className="font-body text-xs tracking-[0.3em] uppercase text-primary mb-3 text-center">Gallerij</p>
+        <p className="font-body text-xs tracking-[0.3em] uppercase text-primary mb-3 text-center">Galerij</p>
         <h2 className="font-heading text-4xl md:text-5xl font-light text-foreground mb-16 text-center">
           Een blik op het werk
         </h2>
