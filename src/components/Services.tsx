@@ -38,9 +38,9 @@ const Services = () => {
           {services.map((service) => (
             <div
               key={service.title}
-              className="group aspect-square flex flex-col justify-center overflow-hidden p-6 lg:p-10 bg-background rounded-sm border border-border hover:border-primary/40 hover:shadow-lg transition-all duration-500 cursor-default"
+              className="group aspect-square flex flex-col items-center justify-center text-center overflow-hidden p-6 lg:p-10 bg-background rounded-sm border border-border hover:border-primary/40 hover:shadow-lg transition-all duration-500 cursor-default"
             >
-              <span className="block text-3xl text-primary/60 group-hover:text-primary transition-colors duration-500 mb-4">
+              <span className="block text-3xl text-primary/60 group-hover:text-primary transition-colors duration-500 mb-4 text-center">
                 {service.icon}
               </span>
               <h3 className="font-heading text-xl lg:text-2xl font-medium text-foreground mb-2">
