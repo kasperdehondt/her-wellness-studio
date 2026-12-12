@@ -9,7 +9,7 @@ import groepstherapie from "@/assets/gallery-groepstherapie.jpg";
 const galleryItems = [
   { aspect: "aspect-[3/4]", label: "Creatieve workshops", image: creatieveWorkshops },
   { aspect: "aspect-square", label: "Pilates", image: pilatesYoga },
-  { aspect: "aspect-[4/3]", label: "Kunstproces", image: emoties },
+  { aspect: "aspect-[4/3]", label: "Creatieve therapie", image: emoties },
   { aspect: "aspect-[3/4]", label: "Yoga", image: yoga },
   { aspect: "aspect-[4/3]", label: "Gesprekstherapie", image: gesprekstherapie },
   { aspect: "aspect-square", label: "Groepstherapie", image: groepstherapie },
