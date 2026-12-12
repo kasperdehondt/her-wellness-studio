@@ -61,7 +61,7 @@ const Atelier = () => {
           <p className="font-body text-muted-foreground max-w-2xl mx-auto leading-relaxed">
             Naast mijn werk als holistisch gezondheidscoach schilder ik. In Atelier Charnel
             onderzoek ik lichamelijkheid, kleur en textuur in olie en acryl. Werk is te koop —
-            neem gerust contact op voor prijzen of een atelierbezoek.
+            neem gerust contact op voor prijzen of bespreking van een commissie.
           </p>
         </section>
 
