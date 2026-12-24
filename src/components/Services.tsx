@@ -28,25 +28,25 @@ const Services = () => {
 
   return (
     <section id="services" className="py-24 md:py-32 bg-card">
-      <div ref={ref} className="opacity-0 max-w-7xl mx-auto px-8 md:px-16 lg:px-24">
+      <div ref={ref} className="opacity-0 max-w-7xl mx-auto px-8 md:px-16 lg:px-8">
         <p className="font-body text-xs tracking-[0.3em] uppercase text-primary mb-3 text-center">Diensten</p>
         <h2 className="font-heading text-4xl md:text-5xl font-light text-foreground mb-16 text-center">
           Wat ik aanbied
         </h2>
 
-        <div className="grid sm:grid-cols-2 xl:grid-cols-3 gap-8">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-4">
           {services.map((service) => (
             <div
               key={service.title}
-              className="group aspect-square flex flex-col items-center justify-center text-center overflow-hidden p-6 lg:p-10 bg-background rounded-sm border border-border hover:border-primary/40 hover:shadow-lg transition-all duration-500 cursor-default"
+              className="group aspect-square flex flex-col items-center justify-center text-center overflow-hidden p-6 lg:p-3 xl:p-5 bg-background rounded-sm border border-border hover:border-primary/40 hover:shadow-lg transition-all duration-500 cursor-default"
             >
-              <span className="block text-3xl text-primary/60 group-hover:text-primary transition-colors duration-500 mb-4 text-center">
+              <span className="block text-3xl text-primary/60 group-hover:text-primary transition-colors duration-500 mb-4 lg:mb-2 text-center">
                 {service.icon}
               </span>
-              <h3 className="font-heading text-xl lg:text-2xl font-medium text-foreground mb-2">
+              <h3 className="font-heading text-xl xl:text-2xl font-medium text-foreground mb-2">
                 {service.title}
               </h3>
-              <p className="font-body text-[13px] lg:text-sm text-muted-foreground leading-relaxed whitespace-pre-line">
+              <p className="font-body text-[13px] lg:text-xs xl:text-sm text-muted-foreground leading-relaxed whitespace-pre-line">
                 {service.description}
               </p>
             </div>
