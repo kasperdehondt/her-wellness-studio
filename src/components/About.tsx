@@ -1,6 +1,5 @@
 import { useScrollFadeIn } from "@/hooks/useScrollFadeIn";
-import gezondheidAsset from "@/assets/gezondheid-nieuw.png.asset.json";
-const gezondheidImg = gezondheidAsset.url;
+import gezondheidImg from "@/assets/gezondheid-nieuw.webp";
 
 const About = () => {
   const ref = useScrollFadeIn();
