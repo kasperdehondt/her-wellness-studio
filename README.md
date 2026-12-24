@@ -11,6 +11,8 @@
 
 ## For Stephanie; Lovable usage
 
+
+
 For live preview in the browser prompt the AI to change the base-url to `/` temporarily. Then, before publishing, revert back to `/her-wellness-studio/` for GitHub Pages hosting.
 ^ Ignore? Implicitly fixed by changing the base-url back to `/` in `vite.config.ts` and using a custom domain?
 ## TODO
