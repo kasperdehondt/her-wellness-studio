@@ -22,9 +22,8 @@ For live preview in the browser prompt the AI to change the base-url to `/` temp
 - [/] Move GH Repo to Personal acc for Steph so that she can access/modify easily (or at least share the repo)
 - [x] kdhndt collaborator access
 - [x] Create domain
-- [ ] Obfuscate/renew credentials (leaked via Outlook -> Personal GMail) + remove `.env` from tracked Git files
-- [ ] Find way for Steph to edit/push from Lovable w/o the need for an IDE or dev tools
-- [ ] Fix pushing via IJ UI, currently only CLI works
+- [x] Find way for Steph to edit/push from Lovable w/o the need for an IDE or dev tools
+
 
 ## Email setup
 
